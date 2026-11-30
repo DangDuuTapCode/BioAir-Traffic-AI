@@ -11,11 +11,11 @@
 | Repository | Public: DangDuuTapCode/BioAir-Traffic-AI |
 | Default branch | main |
 | README | Expanded project overview committed |
-| Project documentation | Charter, status, requirements, technical validation, roadmap, decision log and competition brief committed |
+| Project documentation | Charter, status, requirements, technical validation, roadmap, decision log, competition brief, research matrix, risk register and operating model committed |
 | LICENSE | MIT License exists; scope of coverage requires review |
-| GitHub Issues | 11 open work items surfaced in the current audit |
+| GitHub Issues | 12 active work items; duplicate issues consolidated and closed |
 | Application source code | No application source files verified in the repository |
-| Project board | A configured GitHub Projects board has not been verified |
+| GitHub Projects board | A configured board, views and custom fields have not been verified or created through this work |
 
 ## Prior work reported in project discussions
 
