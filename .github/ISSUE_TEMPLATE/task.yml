@@ -1,0 +1,95 @@
+name: Project task
+description: Create a scoped BioAir project task with verifiable acceptance criteria.
+title: "[P2] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for a bounded deliverable. Do not use it for defects or open-ended research questions.
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What outcome must this task produce?
+      placeholder: Describe the specific outcome.
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - P0
+        - P1
+        - P2
+    validations:
+      required: true
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Phase
+      options:
+        - Phase 0 — Project Foundation
+        - Phase 1 — Concept Prototype
+        - Phase 2 — Engineering Feasibility
+        - Phase 3 — MVP Development
+        - Phase 4 — Controlled Pilot
+        - Phase 5 — Productization
+    validations:
+      required: true
+  - type: dropdown
+    id: workstream
+    attributes:
+      label: Workstream
+      options:
+        - Product & Research
+        - Biological Engineering
+        - Mechanical Design
+        - Electrical & Energy
+        - Sensors & Embedded
+        - AI & Data
+        - Digital Platform
+        - Product Governance
+        - Competition
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and non-goals
+      description: State what is included and what must not be changed or assumed.
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable
+      description: Name the artifact, decision, test or report that will be produced.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Use measurable, reviewable checklist items.
+      value: |
+        - [ ] 
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies, risks and assumptions
+      description: Include links to related issues and identify unverified assumptions.
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence required
+      description: What links, test records, datasets or review notes prove completion?
+    validations:
+      required: true
