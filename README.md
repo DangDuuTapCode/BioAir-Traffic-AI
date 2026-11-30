@@ -63,8 +63,8 @@ The project is currently positioned between Phase 0 and Phase 1. The existence o
 |---|---|
 | docs/PROJECT_CHARTER.md | Project purpose, scope and governance |
 | docs/TECHNICAL_ARCHITECTURE.md | Proposed physical, sensing and digital system boundaries |
-| docs/ENGINEERING_RISKS.md | Engineering and deployment risk register |
-| docs/PROJECT_BOARD_CONFIGURATION.md | GitHub Projects workflow, fields and management views |
+| docs/RISK_REGISTER.md | Project risk ratings, owners and mitigations |
+| docs/PROJECT_OPERATING_MODEL.md | Governance, workflow states, review cadence and board configuration |
 | docs/PROJECT_STATUS.md | Verified progress, blockers and next actions |
 | docs/PRODUCT_REQUIREMENTS.md | Product requirements and acceptance criteria |
 | docs/TECHNICAL_VALIDATION.md | Scientific and engineering validation plan |
