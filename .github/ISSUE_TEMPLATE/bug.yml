@@ -1,0 +1,78 @@
+name: Bug report
+description: Report a reproducible defect in the BioAir code, prototype or project tooling.
+title: "[Bug] "
+labels: []
+body:
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical — safety, data loss or major outage
+        - High — core feature unusable
+        - Medium — feature impaired with workaround
+        - Low — minor visual or usability defect
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - 3D prototype
+        - UI and UX
+        - Simulation and data
+        - Sensors and embedded
+        - AI and analytics
+        - Documentation
+        - GitHub Project and automation
+        - Build and deployment
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, OS, device, branch, commit and relevant configuration.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Screenshots, logs, console output or a minimal reproduction.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Resolution criteria
+      value: |
+        - [ ] Root cause identified.
+        - [ ] Fix is tested.
+        - [ ] Regression check is completed.
+        - [ ] Documentation is updated if needed.
+    validations:
+      required: true
