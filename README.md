@@ -71,8 +71,6 @@ The project is currently positioned between Phase 0 and Phase 1. The existence o
 | docs/ROADMAP.md | Phases, milestones and stage gates |
 | docs/DECISION_LOG.md | Architecture decisions and rationale |
 | docs/RESEARCH_MATRIX.md | Scientific evidence and research questions |
-| docs/RISK_REGISTER.md | Project risks, mitigation and owners |
-| docs/PROJECT_OPERATING_MODEL.md | Governance, workflow and GitHub Projects configuration |
 | docs/COMPETITION/P-INNOVATION-2027.md | Competition context and preparation |
 | prototype/3d-model/ | Blender source files, exports and model documentation |
 | prototype/web-demo/ | Interactive web demonstration |
