@@ -13,9 +13,9 @@
 | README | Expanded project overview committed |
 | Project documentation | Charter, status, requirements, technical validation, roadmap, decision log, competition brief, research matrix, risk register and operating model committed |
 | LICENSE | MIT License exists; scope of coverage requires review |
-| GitHub Issues | 8 active work items after duplicate triage |
+| GitHub Issues | 11 open work items after reopening canonical issues #12–#14 |
 | Application source code | No application source files verified in the repository |
-| GitHub Projects board | A configured board, views and custom fields have not been verified or created through this work |
+| GitHub Projects board | Existing Project page observed with six views; seven enabled workflows reported. Exact field and automation settings still require UI inspection |
 
 ## Prior work reported in project discussions
 
@@ -51,3 +51,18 @@ Any web demonstration using mock data must label it as simulated. TENG, MFC and 
 ## Status policy
 
 Done requires acceptance criteria and evidence. In Progress means work has started but is incomplete. Blocked requires a named dependency. Backlog means approved work not yet started. Update this file whenever a material status change occurs.
+
+
+## Project management setup update — 30 November 2026
+
+A dedicated setup branch, `project/management-system-setup`, has been created. It contains:
+- `docs/PROJECT_SETUP_BLUEPRINT.md`: proposed fields, status policy, six-view configuration, seven workflow specifications, iteration policy, issue inventory, stage gates and review checklists.
+- `.github/ISSUE_TEMPLATE/task.yml`: structured task intake.
+- `.github/ISSUE_TEMPLATE/research.yml`: evidence-based research intake.
+- `.github/ISSUE_TEMPLATE/bug.yml`: reproducible defect intake.
+
+Canonical issues #12, #13 and #14 were reopened because duplicate issues #4, #5 and #6 explicitly identify them as the canonical work items. The repository now has eleven open project issues.
+
+**Not yet applied:** GitHub Project custom-field changes, view filters/grouping, iteration dates and workflow automation edits. The available GitHub connection in this session does not expose Project-board mutation operations. Do not claim these settings are configured until they are verified in the Project UI.
+
+**Next gate:** review the setup branch and merge it when accepted, then apply the Project UI configuration from the blueprint and record the actual settings.
