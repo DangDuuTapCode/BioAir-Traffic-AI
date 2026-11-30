@@ -1,6 +1,8 @@
 # Project Status
 
-**As of:** 30 November 2026. **Overall:** Foundation baseline in progress. **Current phase:** Phase 0 — Project Foundation, with prior concept-design work available for review.
+**As of:** 30 November 2026  
+**Overall status:** Project foundation established; concept development remains in progress  
+**Current phase:** Phase 0 — Project Foundation, with Phase 1 — Concept Prototype work underway
 
 ## Verified repository state
 
@@ -8,12 +10,12 @@
 |---|---|
 | Repository | Public: DangDuuTapCode/BioAir-Traffic-AI |
 | Default branch | main |
-| Initial commit | 020d24af8c54f8bd36f357ac171a7fd740f99463 |
-| README | Expanded project overview committed on 30 November 2026 |
-| LICENSE | MIT License exists |
-| .gitignore | Node.js and common frontend build exclusions exist |
-| GitHub Issues | None found at baseline |
-| Application source code | No application source files found at repository root |
+| README | Expanded project overview committed |
+| Project documentation | Charter, status, requirements, technical validation, roadmap, decision log and competition brief committed |
+| LICENSE | MIT License exists; scope of coverage requires review |
+| GitHub Issues | 11 open work items surfaced in the current audit |
+| Application source code | No application source files verified in the repository |
+| Project board | A configured GitHub Projects board has not been verified |
 
 ## Prior work reported in project discussions
 
@@ -29,20 +31,23 @@
 
 ## Current blockers
 
-| Blocker | Required evidence |
-|---|---|
-| Problem and pollutant scope not frozen | Research-backed problem statement and pollutant priority |
-| Treatment mechanism unresolved | Comparative mechanism study |
-| Airflow path undefined | System schematic and airflow test concept |
-| Reactor mass and geometry concern | Mass budget and alternative geometry study |
-| Mounting and wind loads unverified | Load path, assumptions and structural review |
-| Sensor requirements undefined | Sensor shortlist and validation protocol |
-| Competition registration not confirmed | Team confirmation and organizer guidance |
+| Priority | Blocker | Required evidence |
+|---|---|---|
+| Critical | P-Innovation application and selection status not confirmed | Submission confirmation and official organizer communication |
+| Critical | Problem statement and target use case not frozen | Research-backed problem statement |
+| Critical | Treatment mechanism not selected | Comparative evidence matrix |
+| Critical | Airflow path undefined | System schematic and airflow test concept |
+| High | Reactor mass and geometry concern | Mass budget and alternative geometry study |
+| High | Mounting and wind loads unverified | Load path, assumptions and structural review |
+| High | Sensor requirements undefined | Sensor shortlist and validation protocol |
+| High | License scope may not match intended ownership of code, 3D assets and research documents | Explicit licensing decision |
 
-## Immediate priorities
+## Immediate execution priorities
 
-Confirm competition and team status, freeze the problem statement, create a traceable research matrix, compare treatment architectures and audit existing Blender files without overwriting the main project. Any web demo using mock data must label it as simulated.
+First confirm competition eligibility, application and selection status. Next freeze the problem statement and target urban use case, then build the evidence matrix for target pollutants and treatment mechanisms. Only after the evidence review should the team lock the first biological experiment and airflow architecture. In parallel, audit the current Blender files without overwriting the main project.
+
+Any web demonstration using mock data must label it as simulated. TENG, MFC and solar autonomy remain exploratory. Active traffic-pole installation remains outside the MVP until structural, electrical, safety and permission requirements are resolved.
 
 ## Status policy
 
-Done requires acceptance criteria and evidence. In Progress means work has started but is incomplete. Blocked requires a named dependency. Backlog means approved work not yet started. This file is the source of truth for verified project status.
+Done requires acceptance criteria and evidence. In Progress means work has started but is incomplete. Blocked requires a named dependency. Backlog means approved work not yet started. Update this file whenever a material status change occurs.
