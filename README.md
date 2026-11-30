@@ -1,85 +1,100 @@
 # BioAir Traffic AI
 
-**An urban air-quality monitoring and bio-inspired environmental technology concept, supported by an interactive 3D simulation platform.**
+**An AI-assisted, microalgae-based urban air-quality treatment concept for smart traffic infrastructure.**
 
-BioAir Traffic AI is a student-led innovation project exploring how bio-inspired air-treatment concepts, environmental sensing, smart-city infrastructure and digital visualization could work together to address urban air-quality challenges.
+BioAir Traffic AI is a student-led environmental innovation project exploring how biological air-treatment modules, environmental sensing, and intelligent monitoring could be integrated with existing urban traffic infrastructure. The concept places a modular system around traffic-signal poles to investigate a space-efficient approach that does not occupy additional sidewalk area.
 
-The project is being developed in the context of **P-Innovation 2027 at the Posts and Telecommunications Institute of Technology (PTIT)**. Its long-term direction is a research-backed, testable product. The current work is at the concept and prototype-planning stage; it is not yet a validated air-purification product or deployed monitoring network.
+The project combines microalgae-based biological research using *Chlorella*, sensor-driven environmental monitoring, and an interactive digital platform for visualization and simulation. Photocatalytic treatment and alternative energy harvesting remain research directions until performance, safety, integration requirements, and energy budgets are tested.
 
-## Project overview
+## Project status
 
-| Attribute | Current definition |
-|---|---|
-| Domain | Environmental technology, urban air quality, IoT and 3D simulation |
-| Competition context | P-Innovation 2027, PTIT |
-| Current stage | Concept development and visual prototype preparation |
-| Product ambition | A testable environmental monitoring and bio-inspired air-treatment system |
-| Status | [Project status](docs/PROJECT_STATUS.md) |
-| Roadmap | [Product roadmap](docs/PRODUCT_ROADMAP.md) |
+**Current stage: concept development and 3D proof-of-concept preparation.**
 
-## Problem being explored
+The project has an established concept, a preliminary system architecture, and an existing Blender assembly scene reported to contain approximately 120 model objects. The 3D model remains under design review. Its dimensions are illustrative unless explicitly identified as measured or verified.
 
-Urban traffic corridors concentrate emissions and expose people to changing outdoor air conditions. BioAir Traffic AI investigates whether a modular environmental system could combine local air-quality measurement, a carefully engineered air-treatment module and a digital layer that makes environmental conditions easier to understand.
+The current prototype communicates the concept. It is not an operational air-purification product and does not demonstrate measured pollutant-removal performance.
 
-The project does not assume that a visual concept proves pollutant removal. Each proposed treatment mechanism must be supported by credible research and measured experiments before performance claims are made.
+## Problem and opportunity
 
-## Product direction
+Urban traffic corridors concentrate emissions and expose pedestrians, commuters, and nearby communities to air pollution. Monitoring can describe local conditions, but monitoring alone does not reduce pollutant exposure. BioAir investigates whether a compact, maintainable biological treatment module could complement urban environmental monitoring infrastructure.
 
-| System layer | Intended role | Validation required |
+The project does not assume that a traffic-pole installation is automatically safe or effective. Airflow, biological performance, structural loading, maintenance, electrical safety, weather resistance, and deployment permissions must be assessed before real-world installation.
+
+## Proposed system architecture
+
+| Subsystem | Current concept | Validation required |
 |---|---|---|
-| Physical environmental module | Explore a compact, serviceable bio-inspired air-treatment concept | Airflow, contact time, pollutant-specific removal, safety, maintenance and structural feasibility |
-| Sensing and embedded system | Measure selected environmental parameters and report device status | Sensor selection, calibration, placement, reliability and data quality |
-| Digital platform | Present measurements and clearly labelled simulation data through a 3D urban interface | Data provenance, synchronization, usability and separation of real versus simulated data |
+| Biological treatment | Microalgae, initially *Chlorella vulgaris*, in a modular photobioreactor | Strain suitability, culture stability, gas transfer and measurable CO2 uptake |
+| Air handling | A controlled path bringing air into contact with the biological system | Contact method, airflow, pressure drop, residence time and contamination control |
+| Environmental sensing | Sensors for selected air-quality and operating parameters | Sensor selection, calibration, cross-sensitivity and data quality |
+| Intelligent control | Monitoring and rule-based control, with AI-assisted analysis as a later capability | Control requirements, safe limits and reproducible evaluation |
+| Digital platform | Dashboard and interactive 3D visualization | Data provenance and separation of live, simulated and illustrative values |
+| Energy | Initial low-voltage power architecture; solar, TENG and MFC are research options | Measured energy budget, generation and storage feasibility |
+| Urban mounting | Modular enclosure concept around a traffic-signal pole; preliminary 2.5 m reference | Pole compatibility, load path, wind, vibration, access and approvals |
 
-The exact biological process, reactor geometry, airflow architecture, sensor set and deployment configuration remain engineering decisions.
+## Development principles
 
-## Current development status
+**Evidence before claims.** No pollutant-removal rate, energy autonomy, cost target, tree-equivalence claim, or field effectiveness is treated as proven without a documented test and traceable data.
 
-**Current phase: Project Foundation and Concept Prototype preparation.**
+**Prototype before deployment.** The team will validate biological performance and sensing independently before attempting an integrated urban-scale module.
 
-The GitHub repository has been initialized. The project charter, status baseline, roadmap, technical architecture direction, risk register and contribution process are being documented. A previous Blender concept scene has been explored in project discussions, but its dimensions and engineering performance are illustrative until independently checked.
+**Safety and maintainability by design.** Water, electrical components, outdoor exposure, structural loads, service access, and biological containment are first-class engineering requirements.
 
-There is no verified MVP, field deployment, validated purification result or live sensor network at this stage.
+**Transparent data.** Every dashboard value must be identified as measured, simulated, or illustrative. Simulated data must never be presented as live sensor measurements.
 
-## Roadmap
+**Modular development.** Biological, sensing, control, digital, and mechanical subsystems should be developed and tested independently before integration.
 
-| Phase | Outcome | Exit condition |
+## Product development roadmap
+
+| Phase | Objective | Exit evidence |
 |---|---|---|
-| 0. Foundation | Defined problem, scope, ownership and evidence standards | Project charter and initial work plan reviewed |
-| 1. Concept prototype | Clear visual and interactive explanation of the proposed system | Prototype communicates the concept without implying unverified performance |
-| 2. Engineering feasibility | Research-backed architecture and test plans | Critical technical risks have testable answers |
-| 3. MVP development | Limited, measurable prototype integrating selected hardware and software | Functional tests and documented measurements completed |
-| 4. Controlled pilot | Evaluation in a controlled and appropriately authorized setting | Safety, reliability and performance evidence reviewed |
-| 5. Productization | Maintainable design, operating model and commercialization case | Product, regulatory, operational and business requirements assessed |
+| 0. Project Foundation | Establish scope, requirements, owners, risks and decisions | Approved project baseline and prioritized backlog |
+| 1. Concept Prototype | Communicate the concept through a reviewed 3D model | Approved concept model, architecture diagram and honest demonstration |
+| 2. Engineering Feasibility | Test biological, airflow, sensing, power, structural and safety assumptions | Bench-test records, calculations and feasibility decision |
+| 3. MVP Development | Build a controlled biological and sensing prototype | Reproducible measurements, control loop and test report |
+| 4. Controlled Pilot | Evaluate an integrated module in an approved environment | Pilot protocol, safety approval, operating data and maintenance record |
+| 5. Productization | Assess manufacturing, deployment, business model and compliance | Validated requirements, cost model and deployment plan |
 
-## Technology direction
-
-The current planning direction is to use Blender for 3D asset development and export, a web-based 3D frontend for visualization, and a separately designed data layer for simulation and future sensor integration. Candidate technologies include React, TypeScript, Vite and Three.js for the web experience, with a managed realtime database considered for shared simulation state.
-
-These are proposed choices, not a completed or deployed stack. Final selection will follow a technical proof of concept and documented architecture decision.
-
-## Evidence and integrity policy
-
-All measurements must identify their source, timestamp, units, calibration status and whether they are real, simulated or manually entered. Simulated values must never be presented as live sensor readings.
-
-No pollutant-removal percentage, health benefit, energy-autonomy claim, cost estimate, deployment readiness or equivalence to trees will be published as a project result without a reproducible method and supporting evidence.
+The project is currently positioned between Phase 0 and Phase 1. The existence of a concept and Blender scene does not mean engineering feasibility or MVP development is complete.
 
 ## Repository structure
 
-The repository currently contains project documentation and governance. Implementation directories will be added when the corresponding work is ready. Empty folders and speculative code scaffolding are intentionally avoided.
+| Path | Purpose |
+|---|---|
+| docs/PROJECT_CHARTER.md | Project purpose, scope and governance |
+| docs/PROJECT_STATUS.md | Verified progress, blockers and next actions |
+| docs/PRODUCT_REQUIREMENTS.md | Product requirements and acceptance criteria |
+| docs/TECHNICAL_VALIDATION.md | Scientific and engineering validation plan |
+| docs/ROADMAP.md | Phases, milestones and stage gates |
+| docs/DECISION_LOG.md | Architecture decisions and rationale |
+| docs/COMPETITION/P-INNOVATION-2027.md | Competition context and preparation |
+| prototype/3d-model/ | Blender source files, exports and model documentation |
+| prototype/web-demo/ | Interactive web demonstration |
+| research-data/ | Research references, raw data and experiment records |
+| hardware/ | Electronics, sensors and embedded systems |
+| software/ | Digital platform, backend, frontend and simulation |
+
+Directories will be populated as deliverables are created. Their appearance in the roadmap does not imply implementation is complete.
 
 ## Competition context
 
-P-Innovation 2027 is organized by PTIT and its Innovation and Entrepreneurship Center. The published program describes a student innovation and startup competition with stages from selection and interview to incubation, MVP completion, semifinal and final.
+BioAir Traffic AI is being developed in the context of PTIT's P-Innovation 2027 student innovation and startup competition. Published eligibility, timeline and evaluation information is summarized in the [competition brief](docs/COMPETITION/P-INNOVATION-2027.md). The organizer's latest communication takes precedence.
 
-Official information: [P-Innovation 2027 – PTIT IEC](https://iec.ptit.edu.vn/p-innovation-2027-chinh-thuc-khoi-dong-tiep-noi-hanh-trinh-doi-moi-sang-tao/).
+## Claims and evidence policy
 
-The published registration deadline is 25 November 2026. The team must verify whether its application was submitted and whether updated instructions have been announced. This repository does not imply that the team has passed any selection round.
+The project currently makes no verified claim that the proposed system can purify a defined volume of ambient air, remove a specified percentage of PM2.5 or CO2, operate continuously without external energy, replace a specified number of trees, or be manufactured for a fixed per-pole cost. Such claims require a defined test method, calibrated instruments, baseline comparison, repeatable trials, and documented uncertainty.
 
-## License
+## Project information
 
-The repository currently contains an MIT License. Before distributing physical designs, 3D assets, datasets, branding or third-party materials, the project will define ownership and licensing boundaries for each asset class. The presence of an MIT license file should not be interpreted as permission to redistribute third-party materials.
+| Field | Value |
+|---|---|
+| Project | BioAir Traffic AI |
+| Category | Environmental technology, microalgae biotechnology, AI, IoT and smart-city infrastructure |
+| Institution context | Posts and Telecommunications Institute of Technology (PTIT) |
+| Competition | P-Innovation 2027 |
+| Repository | [DangDuuTapCode/BioAir-Traffic-AI](https://github.com/DangDuuTapCode/BioAir-Traffic-AI) |
+| Current maturity | Concept development and 3D proof-of-concept preparation |
 
 ---
 
-**BioAir Traffic AI is a research-led innovation project. The goal is not to make the strongest claim; it is to build the strongest evidence.**
+*BioAir Traffic AI is a research and innovation project in development. Proposed performance, cost, deployment, and energy claims remain subject to validation.*
