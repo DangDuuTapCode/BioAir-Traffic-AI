@@ -1,67 +1,37 @@
 # Architecture and Product Decision Log
 
-This log records decisions that materially affect scope, architecture, safety, cost, claims or delivery. Proposed decisions remain proposed until accepted by the project lead.
+This log records decisions that materially affect scope, engineering, cost, safety or maintainability.
 
-## D-001 — Establish staged development
+## D-001 — Separate concept prototype from validated product
 
-**Status:** Accepted  
-**Decision:** Develop through concept prototype, engineering feasibility, controlled MVP, controlled pilot and productization.  
-**Rationale:** The concept contains unvalidated scientific and engineering assumptions. Visual progress must not be mistaken for product validation.
+**Date:** 30 November 2026. **Status:** Accepted.
 
-## D-002 — Prioritize a controlled biological MVP
+Treat the current 3D and web experience as a concept prototype. Label synthetic values as simulated. Do not describe the system as a validated purifier or live sensor network. Visual demonstrations may proceed while engineering feasibility remains open.
 
-**Status:** Accepted  
-**Decision:** The first MVP prioritizes a bench-scale microalgae experiment, measurable biological behavior, reliable sensing and basic monitoring/control.  
-**Rationale:** The biological treatment mechanism is central to the product hypothesis.
+## D-002 — Exclude active traffic-pole deployment from MVP scope
 
-## D-003 — Defer TENG and MFC as primary power sources
+**Date:** 30 November 2026. **Status:** Accepted.
 
-**Status:** Accepted  
-**Decision:** TENG and MFC remain exploratory and are excluded from the first MVP power-critical path.  
-**Rationale:** Usable output has not been measured against system energy demand.
+Structural loading, wind exposure, mounting, electrical safety, maintenance and permissions have not been verified. Do not make installation on active traffic poles an MVP requirement. Evaluate a controlled test rig or otherwise authorized environment first.
 
-## D-004 — Defer active traffic-pole installation
+## D-003 — Defer integrated energy harvesting
 
-**Status:** Accepted  
-**Decision:** No active traffic-pole installation is part of the MVP.  
-**Rationale:** Structural loads, wind, vibration, electrical safety, service access and public-infrastructure permissions are unresolved.
+**Date:** 30 November 2026. **Status:** Accepted.
 
-## D-005 — Treat 3D dimensions as illustrative unless verified
+Defer integrated TENG/MFC or energy-autonomous operation until subsystem loads and energy-generation evidence are measured. Use a controlled power source for early testing.
 
-**Status:** Accepted  
-**Decision:** Current concept-model dimensions must be labeled illustrative unless backed by measured specifications or calculations.
+## D-004 — Separate realtime simulation from sensor telemetry
 
-## D-006 — Separate measured, simulated and illustrative data
+**Date:** 30 November 2026. **Status:** Accepted.
 
-**Status:** Accepted  
-**Decision:** Every displayed value must identify its source category.  
-**Rationale:** Mock data must not imply live sensor integration or verified environmental performance.
+Distinguish simulation, manual input and real sensor readings through explicit source metadata. Shared simulation state must not be represented as live telemetry.
 
-## D-007 — Airflow architecture remains open
+## D-005 — Treat current dimensions as illustrative
 
-**Status:** Open  
-**Decision required:** Compare bubble-column, separate gas-contactor, flat-panel and tubular options.  
-**Reason:** Airflow path, transfer performance, pressure drop, residence time, cleaning and water containment are unvalidated.
+**Date:** 30 November 2026. **Status:** Accepted.
 
-## D-008 — Reassess water volume and module mass
+Dimensions in concept models are illustrative unless a drawing is explicitly marked as reviewed and controlled. No fabrication or installation decision may rely on the concept model alone.
 
-**Status:** Open  
-**Decision required:** Compare slim tubular, flat-panel and split-cell designs; calculate operating mass and structural loads.
+## Open decisions
 
-## D-009 — Define the first target pollutant and test endpoint
-
-**Status:** Open  
-**Decision required:** Select a primary measurable endpoint for the first controlled experiment.
-
-## Decision template
-
-### D-XXX — Decision title
-
-**Status:** Proposed / Accepted / Rejected / Superseded  
-**Date:** YYYY-MM-DD  
-**Context:** Problem requiring a decision  
-**Options considered:** Alternatives evaluated  
-**Decision:** Selected option  
-**Rationale:** Why it was selected  
-**Consequences:** Scope, cost, risk or architecture impact  
-**Evidence:** Research, calculations, tests or review records
+Treatment mechanism, reactor architecture, airflow configuration, target pollutant, sensor set, embedded controller, data transport, database, authentication model, final hosting stack and asset licensing boundaries remain open.

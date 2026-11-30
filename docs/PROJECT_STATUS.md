@@ -1,65 +1,48 @@
 # Project Status
 
-**Status date:** 2026-11-30  
-**Overall status:** Early concept development  
-**Current phase:** Project Foundation, with Concept Prototype work underway
+**As of:** 30 November 2026. **Overall:** Foundation baseline in progress. **Current phase:** Phase 0 — Project Foundation, with prior concept-design work available for review.
 
-## Executive status
-
-BioAir Traffic AI has an established project identity and a preliminary concept centered on a modular microalgae-based air-treatment system integrated with smart traffic infrastructure. A Blender concept scene has been developed outside this repository and is undergoing design refinement. This repository initially contained only a minimal README and one initial commit.
-
-The project has not demonstrated a working biological treatment system, validated airflow path, calibrated sensor pipeline, integrated MVP or real-world pilot. The 3D work is a communication prototype, not proof of engineering performance.
-
-## Repository baseline at audit
+## Verified repository state
 
 | Item | Verified state |
 |---|---|
-| Repository | DangDuuTapCode/BioAir-Traffic-AI |
+| Repository | Public: DangDuuTapCode/BioAir-Traffic-AI |
 | Default branch | main |
-| Visibility | Public |
-| Commit history | One initial commit |
-| Existing README before setup | One-line description |
-| Existing GitHub Issues | None |
-| Existing branches | main only |
+| Initial commit | 020d24af8c54f8bd36f357ac171a7fd740f99463 |
+| README | Expanded project overview committed on 30 November 2026 |
+| LICENSE | MIT License exists |
+| .gitignore | Node.js and common frontend build exclusions exist |
+| GitHub Issues | None found at baseline |
+| Application source code | No application source files found at repository root |
 
-## Workstream status
+## Prior work reported in project discussions
 
-| Workstream | Current state |
-|---|---|
-| Product concept | High-level concept established |
-| Scientific research | Mechanisms identified; claims unvalidated |
-| System architecture | Preliminary; airflow and interfaces unresolved |
-| 3D industrial design | Existing Blender assembly reported to contain approximately 120 objects; not independently verified from repository |
-| Web platform | Architecture discussed; implementation not present in repository |
-| Sensors and embedded systems | No verified hardware prototype or calibration record |
-| Biological experiment | No verified controlled experiment or dataset |
-| Power system | TENG, MFC and solar are research options, not validated architecture |
-| Testing and validation | No test results committed at baseline |
-| Business and deployment | No verified customer discovery, approval or cost model |
-
-## Critical blockers
-
-| Priority | Blocker | Required response |
+| Work area | Reported progress | Verification status |
 |---|---|---|
-| Critical | Biological performance is unmeasured | Define a controlled bench-scale experiment |
-| Critical | Airflow and gas-contact architecture are undefined | Compare candidate reactor and contactor approaches |
-| Critical | Structural and water-load design is unverified | Rework toward slim, serviceable modules and calculate loads |
-| High | Sensor selection and calibration are undocumented | Define specifications and calibration protocol |
-| High | Water and electrical safety design is incomplete | Define separation, glands, conduit, drainage and isolation |
-| High | Team roles and competition status are not recorded | Record roster, responsibilities, registration and selection status |
+| Concept design | Blender assembly and exploded-scene concept discussed | Requires current file review |
+| 3D assets | Blender package and GLB export discussed | Not present in this repository at baseline |
+| Mechanical design | Modular components and mounting concept explored | Not structurally validated |
+| Digital platform | React, TypeScript, Vite, Three.js and realtime state proposed | Proposal only |
+| Hosting | Cloudflare Pages proposed | Not deployed |
+| Data layer | Firebase Realtime Database and Authentication proposed | Not configured |
+| Simulation | Mock environmental data proposed | Not verified as sensor data |
+
+## Current blockers
+
+| Blocker | Required evidence |
+|---|---|
+| Problem and pollutant scope not frozen | Research-backed problem statement and pollutant priority |
+| Treatment mechanism unresolved | Comparative mechanism study |
+| Airflow path undefined | System schematic and airflow test concept |
+| Reactor mass and geometry concern | Mass budget and alternative geometry study |
+| Mounting and wind loads unverified | Load path, assumptions and structural review |
+| Sensor requirements undefined | Sensor shortlist and validation protocol |
+| Competition registration not confirmed | Team confirmation and organizer guidance |
 
 ## Immediate priorities
 
-| Order | Deliverable | Acceptance evidence |
-|---|---|---|
-| 1 | Confirm P-Innovation application and selection status | Official confirmation recorded |
-| 2 | Approve scope and claims policy | Project charter and assumptions reviewed |
-| 3 | Review Blender model | Model audit and design specification |
-| 4 | Define biological experiment | Protocol, controls, variables and measurement method |
-| 5 | Decide airflow architecture | Comparative decision record |
-| 6 | Specify minimum sensor and control architecture | Sensor shortlist and calibration plan |
-| 7 | Prepare first MVP plan | BOM estimate, test environment, schedule and owners |
+Confirm competition and team status, freeze the problem statement, create a traceable research matrix, compare treatment architectures and audit existing Blender files without overwriting the main project. Any web demo using mock data must label it as simulated.
 
-The official competition announcement places interviews in the first week of December 2026. The team's selection status is not verified and must not be assumed.
+## Status policy
 
-Update this file when a deliverable is completed, a blocker changes or a milestone is reached. Every Done status must link to evidence.
+Done requires acceptance criteria and evidence. In Progress means work has started but is incomplete. Blocked requires a named dependency. Backlog means approved work not yet started. This file is the source of truth for verified project status.

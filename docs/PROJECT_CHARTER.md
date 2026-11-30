@@ -1,40 +1,42 @@
 # Project Charter
 
-## Project identity
+**Baseline:** 30 November 2026. **Program context:** P-Innovation 2027, PTIT. **Stage:** Concept development and visual prototype preparation.
 
-BioAir Traffic AI is a student-led environmental innovation project exploring a modular microalgae-based air-treatment and environmental-monitoring system integrated with urban traffic infrastructure.
+## Executive summary
+
+BioAir Traffic AI investigates a modular environmental technology concept for urban air-quality contexts. The proposed direction combines a bio-inspired air-treatment module, environmental sensing, connected data handling and an interactive 3D visualization experience. The long-term ambition is a research-backed, testable product. It is not currently a validated purifier, certified monitoring instrument or deployed city system.
+
+## Problem hypothesis
+
+Traffic-adjacent urban environments experience variable air-quality conditions. A compact, maintainable system may help monitor local conditions and investigate a targeted treatment approach. The project must establish target pollutants, use context, scientifically credible treatment mechanism and safe practical form factor. This is a hypothesis, not a proven outcome.
 
 ## Product vision
 
-Develop a maintainable, evidence-based biological air-treatment and monitoring platform. Validate it in controlled environments before considering public infrastructure deployment.
+Develop a modular, measurable and maintainable environmental system whose physical subsystem can be evaluated through controlled tests and whose digital subsystem makes environmental data understandable.
 
-## Current maturity
+## Objectives and evidence
 
-The project is at concept development and 3D proof-of-concept preparation. The Blender concept model is a communication prototype, not a validated engineering design or operational air-purification product.
-
-## Objectives
-
-| Objective | Required evidence |
+| Objective | Evidence required |
 |---|---|
-| Establish a defensible product concept | Research review, requirements and decision records |
-| Test biological performance | Controlled experiment with baseline, calibrated instruments and repeatable results |
-| Establish reliable monitoring | Sensor specifications, calibration and data-quality checks |
-| Demonstrate safe control | Operating limits, fault handling and fail-safe tests |
-| Communicate the concept accurately | Reviewed 3D model and clear separation of concept from measured results |
-| Assess deployment feasibility | Structural, electrical, environmental, maintenance and permission review |
+| Define a credible problem | Research review, user discovery and pollutant prioritization |
+| Select treatment architecture | Comparative engineering study and recorded decision |
+| Establish trustworthy sensing | Sensor specification, calibration plan and data-quality criteria |
+| Build a concept prototype | Reviewed 3D assembly and clearly labelled simulation |
+| Demonstrate an MVP | Functional tests and reproducible measurements |
+| Evaluate product potential | Controlled pilot, safety review and operating-cost analysis |
 
 ## Scope
 
-Current scope includes product definition, research, preliminary architecture, Blender concept modeling, competition preparation and validation planning.
+Current scope includes air-quality research, treatment-mechanism comparison, mechanical and industrial design, sensor planning, simulation, visualization, controlled testing, user discovery and business-model exploration.
 
-The first MVP should be a controlled bench-scale biological and sensing prototype. Active traffic-pole installation, commercial-scale treatment, autonomous off-grid operation, integrated TENG/MFC power, production digital twin and verified pollutant-removal claims are outside the MVP scope.
-
-## Governance
-
-The project lead owns scope, priorities, milestones, risk escalation and decision records. Every task must have an owner, deliverable, acceptance criteria, dependencies and evidence. Workflow: Backlog, Ready, In Progress, In Review, Blocked, Done.
-
-Done means acceptance criteria are met, relevant files are committed, evidence is linked, limitations are documented and the result is reviewed.
+Current out-of-scope commitments include certified purification, guaranteed health benefits, installation on active traffic infrastructure, autonomous operation, energy self-sufficiency, a city-wide network and commercial readiness. Integrated TENG/MFC, a production-grade digital twin and public traffic-pole installation are not MVP commitments.
 
 ## Constraints
 
-The preliminary 2.5 m mounting reference is not a verified installation specification. Current 3D dimensions are illustrative unless supported by measured specifications or calculations. No team roster, role allocation, mentor, budget, registration confirmation or competition selection result is assumed until documented.
+The current 3D concept is illustrative. A previously discussed bioreactor concept with about 88 litres of water-equivalent volume creates a serious mass and support-design concern. The air-contact mechanism is not fixed. Structural loading, wind exposure, drainage, electrical isolation and maintenance access require review.
+
+The published P-Innovation call states a maximum of three students per team and at least one member with IELTS 6.0 or higher. The team must confirm composition, registration and eligibility with the organizer.
+
+## Governance
+
+The project lead owns scope, priorities and milestone decisions. Workstream owners own evidence and acceptance criteria. Safety-, cost-, architecture- or performance-critical decisions must be recorded. A render, mock dashboard or simulation alone does not validate physical performance.
