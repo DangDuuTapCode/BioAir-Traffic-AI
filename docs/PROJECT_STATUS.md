@@ -13,7 +13,7 @@
 | README | Expanded project overview committed |
 | Project documentation | Charter, status, requirements, technical validation, roadmap, decision log, competition brief, research matrix, risk register and operating model committed |
 | LICENSE | MIT License exists; scope of coverage requires review |
-| GitHub Issues | 12 active work items; duplicate issues consolidated and closed |
+| GitHub Issues | 8 active work items after duplicate triage |
 | Application source code | No application source files verified in the repository |
 | GitHub Projects board | A configured board, views and custom fields have not been verified or created through this work |
 
