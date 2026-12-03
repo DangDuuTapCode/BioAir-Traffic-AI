@@ -1,0 +1,77 @@
+name: Research question
+description: Record a scientific or technical question that needs traceable evidence.
+title: "[Research] "
+labels: []
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: State one answerable question.
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - P0
+        - P1
+        - P2
+    validations:
+      required: true
+  - type: dropdown
+    id: workstream
+    attributes:
+      label: Workstream
+      options:
+        - Product & Research
+        - Biological Engineering
+        - Mechanical Design
+        - Electrical & Energy
+        - Sensors & Embedded
+        - AI & Data
+        - Digital Platform
+        - Product Governance
+        - Competition
+    validations:
+      required: true
+  - type: textarea
+    id: hypotheses
+    attributes:
+      label: Hypotheses and scope
+      description: List what is being tested and what is outside scope.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and evidence to collect
+      description: Prefer peer-reviewed research, official standards and manufacturer datasheets. Record DOI or stable URLs.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Comparison or test method
+      description: Include conditions, variables, controls, instruments and limitations where applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision supported
+      description: Explain which product or engineering decision this research will inform.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      value: |
+        - [ ] Sources are traceable.
+        - [ ] Test conditions and limitations are recorded.
+        - [ ] Laboratory evidence is not generalized to field performance.
+        - [ ] Conclusions distinguish evidence from assumptions.
+    validations:
+      required: true
